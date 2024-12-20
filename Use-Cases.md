@@ -1,3 +1,4 @@
+# 3. Use Cases
 ## Objective of the Chapter
 
 The objective of this chapter is to establish a structured approach for modeling system functionalities and interactions using **Use Case Diagrams** and **Sequence Diagrams**. These diagrams are essential for visualizing how the disaster management system will function, how users interact with the system, and how system components communicate with one another. By detailing each use case and interaction sequence, this chapter aims to ensure comprehensive system design documentation, promote clarity in development processes, and facilitate alignment with project goals, business needs, and user expectations.
