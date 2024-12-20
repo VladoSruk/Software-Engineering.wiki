@@ -7,7 +7,7 @@
 
 ## App Name: \<Name acronym\>
 
-### Team: TG08.4 (\<Team acronym\>)
+### Team: SGxx.x (\<Team acronym\>)
 
 ### Instructor: Vlado Sruk  
 ### Demonstrator: Mateja Golec  
