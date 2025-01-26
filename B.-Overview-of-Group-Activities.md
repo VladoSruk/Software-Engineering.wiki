@@ -1,5 +1,7 @@
 TO DO
-#Meeting Log
+
+# Meeting Log
+
 _**Continuous Updates**_
 
 This section should be regularly updated with the meeting log/weekly activity report based on the provided template.
