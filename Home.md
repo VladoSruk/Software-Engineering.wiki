@@ -1,3 +1,4 @@
+# **DO NOT USE in 2026**
 # Software Engineering (2024/2025)
 
 ## University of Zagreb  
